@@ -1,0 +1,11 @@
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\bin\Debug\net8.0\ApartmentManagement.Models.deps.json
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\bin\Debug\net8.0\ApartmentManagement.Models.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\bin\Debug\net8.0\ApartmentManagement.Models.pdb
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.AssemblyInfoInputs.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.AssemblyInfo.cs
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.csproj.CoreCompileInputs.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\refint\ApartmentManagement.Models.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ApartmentManagement.Models.pdb
+D:\Projects\ApartmentManagment\ApartmentManagement.Models\obj\Debug\net8.0\ref\ApartmentManagement.Models.dll

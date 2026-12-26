@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\ApartmentManagment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.business\\apartmentmanagement.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|solutionrelative:apartmentmanagement.business\\apartmentmanagement.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0D50AC-2BEE-4928-BB35-C638A1B1F39C}|ApartmentManagement.Models\\ApartmentManagement.Models.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.models\\entities\\demopattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0D50AC-2BEE-4928-BB35-C638A1B1F39C}|ApartmentManagement.Models\\ApartmentManagement.Models.csproj|solutionrelative:apartmentmanagement.models\\entities\\demopattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.business\\middlewere\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|solutionrelative:apartmentmanagement.business\\middlewere\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|solutionrelative:apartmentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.api\\controllers\\apartmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|solutionrelative:apartmentmanagement.api\\controllers\\apartmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.business\\services\\apartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|solutionrelative:apartmentmanagement.business\\services\\apartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.business\\interfaces\\iapartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|solutionrelative:apartmentmanagement.business\\interfaces\\iapartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\repositorys\\apartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\repositorys\\apartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.business\\dtos\\apartmentinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C35374-22B3-409A-B965-CA270B34FA61}|ApartmentManagement.Business\\ApartmentManagement.Business.csproj|solutionrelative:apartmentmanagement.business\\dtos\\apartmentinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\apartmentmanagement.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\apartmentmanagement.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\interfaces\\iapartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\interfaces\\iapartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\data\\apartmentinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\data\\apartmentinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\migrations\\20261122054220_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\migrations\\20261122054220_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|solutionrelative:apartmentmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.data\\configrations\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A2160-3787-4978-91BF-CD93ADD326EB}|ApartmentManagement.Data\\ApartmentManagement.Data.csproj|solutionrelative:apartmentmanagement.data\\configrations\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|d:\\projects\\apartmentmanagment\\apartmentmanagement.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C84E4081-AD4F-490C-B6DA-1E881E9C5F87}|ApartmentManagement.API\\ApartmentManagement.API.csproj|solutionrelative:apartmentmanagement.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApartmentManagement.Business",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\ApartmentManagement.Business.csproj",
+              "RelativeDocumentMoniker": "ApartmentManagement.Business\\ApartmentManagement.Business.csproj",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\ApartmentManagement.Business.csproj",
+              "RelativeToolTip": "ApartmentManagement.Business\\ApartmentManagement.Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T04:54:57.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogService.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\middlewere\\LogService.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Business\\middlewere\\LogService.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\middlewere\\LogService.cs",
+              "RelativeToolTip": "ApartmentManagement.Business\\middlewere\\LogService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T10:29:29.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DemoPattern.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Models\\Entities\\DemoPattern.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Models\\Entities\\DemoPattern.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Models\\Entities\\DemoPattern.cs",
+              "RelativeToolTip": "ApartmentManagement.Models\\Entities\\DemoPattern.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:24:26.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApartmentController.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\Controllers\\ApartmentController.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.API\\Controllers\\ApartmentController.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\Controllers\\ApartmentController.cs",
+              "RelativeToolTip": "ApartmentManagement.API\\Controllers\\ApartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:44:05.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApartmentService.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\Services\\ApartmentService.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Business\\Services\\ApartmentService.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\Services\\ApartmentService.cs",
+              "RelativeToolTip": "ApartmentManagement.Business\\Services\\ApartmentService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:23:14.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IApartmentService.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\Interfaces\\IApartmentService.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Business\\Interfaces\\IApartmentService.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\Interfaces\\IApartmentService.cs",
+              "RelativeToolTip": "ApartmentManagement.Business\\Interfaces\\IApartmentService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:19:43.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApartmentManagement.Data.csproj",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\ApartmentManagement.Data.csproj",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\ApartmentManagement.Data.csproj",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\ApartmentManagement.Data.csproj",
+              "RelativeToolTip": "ApartmentManagement.Data\\ApartmentManagement.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-22T06:04:08.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IApartmentRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Interfaces\\IApartmentRepository.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\Interfaces\\IApartmentRepository.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Interfaces\\IApartmentRepository.cs",
+              "RelativeToolTip": "ApartmentManagement.Data\\Interfaces\\IApartmentRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:04:20.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApartmentInfoDTO.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\DTOs\\ApartmentInfoDTO.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Business\\DTOs\\ApartmentInfoDTO.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Business\\DTOs\\ApartmentInfoDTO.cs",
+              "RelativeToolTip": "ApartmentManagement.Business\\DTOs\\ApartmentInfoDTO.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:01:34.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261122054220_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Migrations\\20261122054220_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\Migrations\\20261122054220_InitialCreate.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Migrations\\20261122054220_InitialCreate.cs",
+              "RelativeToolTip": "ApartmentManagement.Data\\Migrations\\20261122054220_InitialCreate.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:42:20.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.API\\Program.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\Program.cs",
+              "RelativeToolTip": "ApartmentManagement.API\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:31:33.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApartmentRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Repositorys\\ApartmentRepository.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\Repositorys\\ApartmentRepository.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Repositorys\\ApartmentRepository.cs",
+              "RelativeToolTip": "ApartmentManagement.Data\\Repositorys\\ApartmentRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:06:01.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApartmentInfo.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Data\\ApartmentInfo.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\Data\\ApartmentInfo.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Data\\ApartmentInfo.cs",
+              "RelativeToolTip": "ApartmentManagement.Data\\Data\\ApartmentInfo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:16:06.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Configrations\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.Data\\Configrations\\AppDBContext.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.Data\\Configrations\\AppDBContext.cs",
+              "RelativeToolTip": "ApartmentManagement.Data\\Configrations\\AppDBContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:02:59.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ApartmentManagement.API\\WeatherForecast.cs",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\WeatherForecast.cs",
+              "RelativeToolTip": "ApartmentManagement.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T04:39:01.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ApartmentManagement.API\\appsettings.json",
+              "ToolTip": "D:\\Projects\\ApartmentManagment\\ApartmentManagement.API\\appsettings.json",
+              "RelativeToolTip": "ApartmentManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-22T04:38:44.946Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

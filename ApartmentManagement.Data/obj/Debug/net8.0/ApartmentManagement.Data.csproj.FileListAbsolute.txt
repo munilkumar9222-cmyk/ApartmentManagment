@@ -1,0 +1,17 @@
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Data.deps.json
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Data.runtimeconfig.json
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Data.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Data.pdb
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Models.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\bin\Debug\net8.0\ApartmentManagement.Models.pdb
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.csproj.AssemblyReference.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.AssemblyInfoInputs.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.AssemblyInfo.cs
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.csproj.CoreCompileInputs.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\Apartmen.280F3900.Up2Date
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\refint\ApartmentManagement.Data.dll
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.pdb
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ApartmentManagement.Data.genruntimeconfig.cache
+D:\Projects\ApartmentManagment\ApartmentManagement.Data\obj\Debug\net8.0\ref\ApartmentManagement.Data.dll

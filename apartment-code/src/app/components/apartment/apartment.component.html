@@ -1,0 +1,157 @@
+
+
+<div class="table-container ">
+    <h2 class="pull-left">List of Apartment</h2> <div class="pull-right"><button  class="btn btn-success" (click)="openAddModal()">Add New Apartment</button></div> 
+    <table class="table-zebra">
+       
+        <thead>
+            <tr>
+                <th scope="col">Apartment ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Disc</th>
+                <th scope="col">City</th>
+                <th scope="col">Rent</th>
+                 <th scope="col">Address</th>
+                  <th scope="col">Create Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let apartment of Apartments">
+                <td>{{apartment.ApartmentID}}</td>
+               <td>{{apartment.Title}}</td>
+               <td>{{apartment.Disc}}</td>
+               <td>{{apartment.City}}</td>
+                 <td>{{apartment.Rent}}</td>
+               <td>{{apartment.Address}}</td>
+              
+                <td>{{apartment.CreateDate}}</td>
+            </tr>
+            <tr *ngIf="Apartments.length === 0">
+                <td colspan="6">No apartments found</td>
+            </tr>
+            
+        </tbody>
+    </table>
+</div>
+
+@if (showModal) {
+
+<div class="modal d-block" style="background-color: rgba(0,0,0,0.5);">
+
+  <div class="modal-dialog modal-lg">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Add Apartment</h5>
+        <button type="button" class="btn-close"
+                (click)="closeModal()"></button>
+      </div>
+
+      <form [formGroup]="apartmentForm"
+            (ngSubmit)="saveApartment()">
+
+        <div class="modal-body">
+
+          <div class="row">
+
+            <!-- Title -->
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Apartment Title</label>
+
+              <input type="text" class="form-control"
+                     formControlName="title">
+
+              @if (apartmentForm.get('title')?.touched &&
+                   apartmentForm.get('title')?.invalid) {
+                <div class="text-danger">Title is required.</div>
+              }
+            </div>
+
+            <!-- City -->
+            <div class="col-md-6 mb-3">
+              <label class="form-label">City</label>
+
+              <input type="text" class="form-control"
+                     formControlName="city">
+
+              @if (apartmentForm.get('city')?.touched &&
+                   apartmentForm.get('city')?.invalid) {
+                <div class="text-danger">City is required.</div>
+              }
+            </div>
+
+            <!-- Address -->
+            <div class="col-md-12 mb-3">
+              <label class="form-label">Address</label>
+
+              <input type="text" class="form-control"
+                     formControlName="address">
+
+              @if (apartmentForm.get('address')?.touched &&
+                   apartmentForm.get('address')?.invalid) {
+                <div class="text-danger">Address is required.</div>
+              }
+            </div>
+
+            <!-- Rent -->
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Monthly Rent</label>
+
+              <input type="number" class="form-control"
+                     formControlName="rent">
+
+              @if (apartmentForm.get('rent')?.touched &&
+                   apartmentForm.get('rent')?.hasError('required')) {
+                <div class="text-danger">Rent is required.</div>
+              }
+
+              @if (apartmentForm.get('rent')?.touched &&
+                   apartmentForm.get('rent')?.hasError('min')) {
+                <div class="text-danger">Rent must be greater than zero.</div>
+              }
+            </div>
+
+            <!-- Active -->
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Status</label>
+
+              <select class="form-select" formControlName="isActive">
+                <option [ngValue]="true">Active</option>
+                <option [ngValue]="false">Inactive</option>
+              </select>
+            </div>
+
+            <!-- Description -->
+            <div class="col-md-12 mb-3">
+              <label class="form-label">Description</label>
+
+              <textarea class="form-control" rows="3"
+                        formControlName="disc"></textarea>
+
+              @if (apartmentForm.get('disc')?.touched &&
+                   apartmentForm.get('disc')?.invalid) {
+                <div class="text-danger">Description is required.</div>
+              }
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary"
+                  (click)="closeModal()">Close</button>
+
+          <button type="submit" class="btn btn-success">
+            Save Apartment
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+</div>
+
+}
